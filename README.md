@@ -14,6 +14,7 @@ Practical embedded systems, IoT monitoring, and industrial control prototypes de
 
 ---
 
-### 02. Smart Poultry & Piggery Climate Controller *(In Progress)*
+### 02. Smart Poultry & Piggery Climate Controller 
 * **Objective:** Automated brooder temperature regulation (30°C–34°C target window) controlling heating elements and ventilation fans to eliminate livestock mortality.
 * **Tech Stack:** ESP32, DHT22 Temp/Humidity Sensor, Dual Relay Logic
+* **Live interactive simulation:** [Run circuit in wokwi](https://wokwi.com/projects/482761283946913793)
